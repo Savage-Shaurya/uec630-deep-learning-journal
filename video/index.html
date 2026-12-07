@@ -49,13 +49,15 @@ function load(x){
   [...tabs.children].forEach(b=>b.classList.toggle('on',b.dataset.k===x.k));
   seen=LS('uec-vid-seen-'+x.k,{});
   list.innerHTML=x.ch.map((c,i)=>`<button class="ch${seen[i]?' seen':''}" data-i="${i}"><span class="b">${c.n?'Q'+c.n:'Hi'}</span><span><span class="tm">${fmt(c.t)}</span><span class="qt">${c.title.replace(/</g,'&lt;')}</span></span></button>`).join('');
-  btns=[...list.children];v.src=x.src;now.textContent='Intro';
+  btns=[...list.children];pend=null;v.src=x.src;v.load();now.textContent='Intro';
 }
-list.addEventListener('click',e=>{const b=e.target.closest('.ch');if(!b)return;v.currentTime=V.ch[b.dataset.i].t+0.1;v.play();if(innerWidth<=600)v.scrollIntoView({behavior:'smooth'})});
+let pend=null;
+const seek=t=>{if(v.readyState>=1){v.currentTime=t;pend=null}else pend=t};
+list.addEventListener('click',e=>{const b=e.target.closest('.ch');if(!b)return;seek(V.ch[b.dataset.i].t+0.1);v.play().catch(()=>{});if(innerWidth<=600)v.scrollIntoView({behavior:'smooth'})});
 v.addEventListener('timeupdate',()=>{const t=v.currentTime,C=V.ch;let i=0;for(let k=0;k<C.length;k++)if(C[k].t<=t)i=k;
   if(i!==cur){cur=i;btns.forEach((b,k)=>b.classList.toggle('on',k===i));now.textContent=(C[i].n?'Q'+C[i].n+' · ':'')+C[i].title}
   const end=(C[i+1]||{t:v.duration}).t;if(t>end-8&&!seen[i]){seen[i]=1;btns[i].classList.add('seen');localStorage.setItem('uec-vid-seen-'+V.k,JSON.stringify(seen))}
   if(Math.floor(t)%5===0)localStorage.setItem('uec-vid-pos-'+V.k,t)});
-v.addEventListener('loadedmetadata',()=>{const p=+localStorage.getItem('uec-vid-pos-'+V.k);if(p>5&&p<v.duration-5)v.currentTime=p});
+v.addEventListener('loadedmetadata',()=>{if(pend!=null){v.currentTime=pend;pend=null;return}const p=+localStorage.getItem('uec-vid-pos-'+V.k);if(p>5&&p<v.duration-5)v.currentTime=p});
 load(V);
 </script></body></html>
