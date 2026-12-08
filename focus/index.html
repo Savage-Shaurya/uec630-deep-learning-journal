@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>UEC630 · Must-know 23 questions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+:root{color-scheme:only light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:#fff0f4;color:#3a1830;font:400 20px/1.6 Nunito,system-ui,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px 80px}
+h1{font:700 38px/1.15 Fredoka,Nunito,sans-serif;margin:0 0 8px}
+.lede{color:#7a5068;margin:0 0 14px}
+.home{display:inline-block;font:600 17px Fredoka,Nunito,sans-serif;color:#d6286a;text-decoration:none;margin-right:16px}
+#nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px;padding:14px;background:#fff;border:2px solid #f4cbd8;border-radius:20px}
+#nav a{font:600 18px Fredoka,Nunito,sans-serif;color:#3a1830;background:#ffe3ec;border-radius:999px;padding:6px 14px;text-decoration:none}
+#nav a:hover{background:#ff6f9c;color:#fff}
+.card{background:#fff;border:2px solid #f4cbd8;border-radius:24px;padding:22px 22px 16px;margin:0 0 26px}
+.qh{display:flex;gap:14px;align-items:flex-start}
+.badge{flex:none;font:700 24px Fredoka,Nunito,sans-serif;background:#ffe3ec;border-radius:16px;padding:6px 12px}
+h2{font:600 23px/1.35 Fredoka,Nunito,sans-serif;margin:4px 0 0}
+.idea{background:#fff2c2;border-radius:18px;padding:12px 16px;margin:16px 0}
+.lbl{display:block;font:700 15px Fredoka,Nunito,sans-serif;color:#7a5068}
+.lbl2{font:700 18px Fredoka,Nunito,sans-serif;color:#d6286a;margin:4px 0 2px}
+ol{margin:0;padding-left:28px} li{margin:6px 0}
+b{font-weight:800}
+code{background:#ffe3ec;border-radius:6px;padding:1px 6px;font-size:.85em;word-break:break-word}
+.num{background:#e6f6f1;border:2px solid #9fd9c8;border-radius:18px;padding:14px 16px;margin:16px 0}
+.numh{font:700 19px Fredoka,Nunito,sans-serif;color:#0d6b59;margin-bottom:6px}
+.num li::marker{font-weight:800;color:#0d6b59}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:14px 0}
+.box{background:#e3efff;border:2px solid #3f8fe0;border-radius:12px;padding:6px 10px;font:600 16px Fredoka,Nunito,sans-serif}
+.arr{color:#3f8fe0;font-weight:800}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:17px}
+th,td{border:2px solid #f4cbd8;padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#ffe3ec;font-family:Fredoka,Nunito,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.chips span{background:#ffe3ec;border-radius:999px;padding:4px 12px;font:600 16px Nunito,sans-serif}
+.top{font-size:15px;color:#d6286a;text-decoration:none}
+.katex{max-width:100%;overflow-x:auto;overflow-y:hidden;display:inline-block;vertical-align:middle;padding:2px 0}
+@media(max-width:600px){body{font-size:18px}h1{font-size:30px}h2{font-size:20px}.card{padding:16px 14px 12px}.badge{font-size:20px}ol{padding-left:22px}}
+@media print{#nav,.top,.home{display:none}.card{break-inside:avoid}}
+</style></head><body><div class="wrap">
+<a class="home" href="../">← Study journal</a><a class="home" href="../video/">▶ Video lessons</a>
+<h1>Must-know 23 ✨</h1>
+<p class="lede">The most important questions in tiny steps. Read the simple idea, learn the numbered points, then work through every numerical in the green box.</p>
+<nav id="nav"><a href="#q13">Q13</a><a href="#q17">Q17</a><a href="#q27">Q27</a><a href="#q28">Q28</a><a href="#q29">Q29</a><a href="#q30">Q30</a><a href="#q31">Q31</a><a href="#q32">Q32</a><a href="#q35">Q35</a><a href="#q36">Q36</a><a href="#q40">Q40</a><a href="#q41">Q41</a><a href="#q42">Q42</a><a href="#q44">Q44</a><a href="#q45">Q45</a><a href="#q47">Q47</a><a href="#q48">Q48</a><a href="#q49">Q49</a><a href="#q50">Q50</a><a href="#q52">Q52</a><a href="#q55">Q55</a><a href="#q56">Q56</a><a href="#q58">Q58</a></nav>
+<section class="card" id="q13">
+<div class="qh"><span class="badge">Q13</span><h2>Why are CNNs particularly suitable for computer vision?</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>A picture is a grid. Nearby pixels belong together. A CNN slides one small detector over the whole picture.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Keeps the 2D grid.</b> No flattening of $32\times32\times3$ into 3072 loose numbers.</li>
+<li><b>Local connectivity.</b> Each neuron looks at a small patch (e.g. $3\times3$).</li>
+<li><b>Parameter sharing.</b> One filter is reused at every position, so there are far fewer weights.</li>
+<li><b>Translation invariance.</b> An edge is found anywhere; pooling tolerates small shifts.</li>
+<li><b>Hierarchy.</b> Edges → parts → whole objects.</li>
+<li><b>Proven.</b> Since <b>AlexNet (2012)</b>, CNNs lead classification, detection and segmentation.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Why sharing saves weights</div><ol><li>Image $32\times32\times3 = 3072$ numbers.</li><li>Fully connected to 100 neurons: $3072\times100 = 307{,}200$ weights.</li><li>Conv with 16 filters of $3\times3\times3$: $(3\cdot3\cdot3+1)\times16 = 28\times16 = 448$ parameters.</li><li><b>448 vs 307,200</b>: about 685× fewer.</li></ol></div>
+<div class="chips"><span>spatial structure</span><span>local connectivity</span><span>parameter sharing</span><span>translation invariance</span><span>hierarchical features</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q17">
+<div class="qh"><span class="badge">Q17</span><h2>What is the vanishing gradient problem in RNNs?</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>The whisper game: the learning signal gets fainter at every step back in time, so early words are forgotten.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Vanishing gradient</b>: the gradient flowing back from late to early time steps becomes <b>tiny</b>.</li>
+<li>At each step back it is multiplied by $W_{hh}^T$ and by $\tanh'$ (between 0 and 1).</li>
+<li>Many multiplications by numbers below 1 shrink it toward 0.</li>
+<li>Largest singular value of $W_{hh}$ <b>&lt; 1 → vanish</b>, <b>&gt; 1 → explode</b>.</li>
+<li>Effect: <b>no long-term dependencies</b>; early weights stop learning.</li>
+<li>Fixes: <b>LSTM / GRU</b>, ReLU, good initialisation, truncated BPTT; <b>gradient clipping</b> for exploding.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: See it shrink</div><ol><li>Suppose each step multiplies the gradient by $0.5$.</li><li>After 10 steps: $0.5^{10} = 0.00098$.</li><li>After 20 steps: $0.5^{20} \approx 9.5\times10^{-7}$, so it is almost zero.</li><li>If each step multiplies by $1.5$: $1.5^{20} \approx 3325$, so it <b>explodes</b>.</li></ol></div>
+<div class="chips"><span>gradient shrinks</span><span>repeated multiplication</span><span>long-term dependencies</span><span>exploding gradient</span><span>LSTM / GRU fix</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q27">
+<div class="qh"><span class="badge">Q27</span><h2>Compare traditional ML and deep learning (features, data, compute, training, applications).</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>ML is a chef who needs ingredients pre-chopped (hand-made features). DL chops them itself but needs a big kitchen (GPU) and lots of groceries (data).</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Traditional ML</b> (SVM, decision tree, random forest, k-NN) learns from <b>hand-made features</b>.</li>
+<li><b>Deep learning</b> = multi-layer neural nets that <b>learn features themselves</b> from raw data.</li>
+<li><b>Pipeline.</b> ML: input → hand features → classifier → output. DL: input → one deep net → output.</li>
+<li><b>Features.</b> ML is manual (<b>SIFT, HOG, MFCC</b>). DL is automatic and hierarchical (edges → parts → objects).</li>
+<li><b>Data.</b> ML works with small data. DL needs <b>large data</b> and keeps improving as data grows.</li>
+<li><b>Compute.</b> ML is low (CPU, minutes). DL is high (<b>GPU/TPU</b>, hours to days).</li>
+<li><b>Training.</b> ML is often convex with few parameters. DL is non-convex with millions of parameters (backprop + SGD).</li>
+<li><b>Interpretability.</b> ML is easier (tree rules). DL is a <b>black box</b>.</li>
+<li><b>Examples.</b> Cat vs dog: HOG + SVM vs CNN on raw pixels. Speech: MFCC + HMM vs spectrogram → CNN/LSTM.</li>
+<li><b>Conclusion.</b> ML suits small tabular data. DL suits large images, speech and text.</li>
+</ol>
+<div class="tw"><table><tr><th>Aspect</th><th>Traditional ML</th><th>Deep Learning</th></tr><tr><td>Features</td><td>Manual (SIFT, HOG)</td><td>Automatic, hierarchical</td></tr><tr><td>Data</td><td>Small / medium</td><td>Large</td></tr><tr><td>Compute</td><td>CPU, minutes</td><td>GPU/TPU, hours–days</td></tr><tr><td>Training</td><td>Convex, few params</td><td>Non-convex, millions, backprop</td></tr><tr><td>Interpretability</td><td>Easy</td><td>Black box</td></tr><tr><td>Applications</td><td>Spam, credit scoring</td><td>Images, speech, translation</td></tr></table></div>
+<div class="chips"><span>hand-crafted features</span><span>feature learning</span><span>large data</span><span>GPU</span><span>black box</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q28">
+<div class="qh"><span class="badge">Q28</span><h2>Explain deep supervised learning: input, labels, forward pass, loss, backprop, updates.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Free throws: shoot (forward), see the miss (loss), find what went wrong (backprop), fix your arm (update). Repeat.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Goal</b>: learn $\hat y = f(x; W, b)$ from labelled pairs $(x^{(i)}, y^{(i)})$.</li>
+<li><b>Input data</b>: collect, resize, <b>normalise</b> (pixels ÷ 255), split <b>train / validation / test</b>.</li>
+<li><b>Labels</b>: correct answer $y$, e.g. <b>one-hot</b> $[0,1,0]$ = cat in (dog, cat, giraffe).</li>
+<li><b>Initialise</b>: small random weights, biases 0.</li>
+<li><b>Forward pass</b>: $z^{[l]} = W^{[l]}a^{[l-1]} + b^{[l]}$, $a^{[l]} = f(z^{[l]})$.</li>
+<li><b>Loss</b>: regression $L=\tfrac12(y-\hat y)^2$; classification <b>cross-entropy</b> $L=-\sum_k y_k\log\hat y_k$.</li>
+<li><b>Backprop</b>: <b>chain rule</b> from output back: $\frac{\partial L}{\partial w} = \frac{\partial L}{\partial \hat y}\cdot\frac{\partial \hat y}{\partial z}\cdot\frac{\partial z}{\partial w}$.</li>
+<li><b>Update</b>: $W \leftarrow W - \eta\,\frac{\partial L}{\partial W}$, $b \leftarrow b - \eta\,\frac{\partial L}{\partial b}$.</li>
+<li><b>Repeat</b> over mini-batches (one <b>epoch</b>) for many epochs, until validation loss stops improving.</li>
+<li><b>Evaluate</b> on the test set (accuracy, precision, recall).</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Cross-entropy before and after training</div><ol><li>Image of a 7. True label: one-hot with 1 at class 7.</li><li>Before training, the net says $P(7)=0.3$. Loss $= -\ln 0.3 = 1.204$ (high).</li><li>After training, $P(7)=0.99$. Loss $= -\ln 0.99 = 0.010$ (low).</li><li>Lower loss means a better prediction.</li></ol></div>
+<div class="chips"><span>labelled data</span><span>forward propagation</span><span>loss function</span><span>backpropagation</span><span>chain rule</span><span>epoch</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q29">
+<div class="qh"><span class="badge">Q29</span><h2>Explain gradient descent mathematically. Derive the weight update rule; importance of learning rate.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>The gradient points uphill. Walk the opposite way, a small step at a time.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Gradient descent</b> minimises loss $L(w)$ by stepping along the <b>negative gradient</b>.</li>
+<li><b>Taylor expansion</b>: $L(w+\Delta w) \approx L(w) + \nabla L(w)^T\Delta w$.</li>
+<li>To make $L$ go down we need $\nabla L^T\Delta w &lt; 0$.</li>
+<li>Choose $\Delta w = -\eta\nabla L(w)$ with $\eta &gt; 0$.</li>
+<li>Then $L(w+\Delta w) \approx L(w) - \eta\|\nabla L(w)\|^2 \le L(w)$, so the loss falls.</li>
+<li><b>Update rule</b>: $w_{t+1} = w_t - \eta\nabla L(w_t)$.</li>
+<li>**Learning rate $\eta$<b>: too small → very slow. Too big → overshoots, zig-zags, </b>diverges<b>. Just right → </b>converges**.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: One neuron, one update</div><ol><li>Neuron $\hat y = wx$. Data $x=2$, $y=4$. Start $w=1$, $\eta=0.1$, $L=\tfrac12(y-\hat y)^2$.</li><li>Forward: $\hat y = 1\times2 = 2$.</li><li>Loss: $L = \tfrac12(4-2)^2 = 2$.</li><li>Gradient (chain rule): $\frac{dL}{dw} = -(y-\hat y)\,x = -(4-2)(2) = -4$.</li><li>Update: $w = 1 - 0.1\times(-4) = 1.4$.</li><li>Check: $\hat y = 2.8$, $L = \tfrac12(1.2)^2 = 0.72$. Loss fell from 2 to 0.72.</li></ol></div>
+<div class="chips"><span>negative gradient</span><span>Taylor expansion</span><span>w ← w − η∇L</span><span>learning rate</span><span>convergence / divergence</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q30">
+<div class="qh"><span class="badge">Q30</span><h2>w = 2, η = 0.1, L(w) = (w − 5)². Find w after three iterations of gradient descent.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>A bowl whose bottom is at w = 5. Each step moves us a bit toward 5.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Rule</b>: $w_{new} = w - \eta\,\frac{dL}{dw}$.</li>
+<li><b>Gradient</b>: $\frac{dL}{dw} = 2(w-5)$.</li>
+<li><b>Simplified</b>: $w_{new} = w - 0.1\times2(w-5) = w - 0.2(w-5)$.</li>
+<li>Do it 3 times, starting from $w_0 = 2$.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: All three iterations</div><ol><li><b>Iteration 1</b>: gradient $= 2(2-5) = -6$. $\;w_1 = 2 - 0.1(-6) = 2 + 0.6 = \mathbf{2.6}$</li><li><b>Iteration 2</b>: gradient $= 2(2.6-5) = -4.8$. $\;w_2 = 2.6 + 0.48 = \mathbf{3.08}$</li><li><b>Iteration 3</b>: gradient $= 2(3.08-5) = -3.84$. $\;w_3 = 3.08 + 0.384 = \mathbf{3.464}$</li><li><b>Loss check</b>: $L(2)=9$, $L(2.6)=5.76$, $L(3.08)=3.6864$, $L(3.464)=2.3593$. The loss falls every step.</li><li><b>Shortcut check</b>: the gap $(w-5)$ is multiplied by $0.8$ each step: $-3\times0.8^3 = -1.536$, so $w_3 = 5 - 1.536 = 3.464$ ✓</li><li>**Answer: $w_3 = 3.464$** (moving toward the minimum at $w=5$).</li></ol></div>
+<div class="chips"><span>gradient</span><span>learning rate</span><span>iteration</span><span>minimum at w = 5</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q31">
+<div class="qh"><span class="badge">Q31</span><h2>Explain SGD and compare it with batch GD and mini-batch GD.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Batch GD reads the whole pile before fixing itself. SGD fixes after every question. Mini-batch fixes after a small handful.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>SGD</b>: update on <b>one random example</b> at a time: $w \leftarrow w - \eta\nabla L_i(w)$.</li>
+<li><b>Batch GD</b>: use <b>all N examples</b> per update: $w \leftarrow w - \eta\frac1N\sum_i\nabla L_i(w)$.</li>
+<li><b>Mini-batch GD</b>: use a group of $B$ (32, 64, 128) examples, giving $N/B$ updates per epoch.</li>
+<li><b>Batch</b>: smooth, stable, exact gradient. But slow and memory-hungry on big data.</li>
+<li><b>SGD</b>: fast, cheap, noise helps escape local minima. But a zig-zag, noisy path.</li>
+<li><b>Mini-batch</b>: the balance, and it uses the GPU well. <b>Used in practice.</b></li>
+<li>Use <b>learning-rate decay</b> to calm the noise near the end.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Updates per epoch (N = 1000)</div><ol><li>Batch GD: 1 update per epoch.</li><li>SGD: 1000 updates per epoch (one per example).</li><li>Mini-batch, $B=32$: $1000/32 = 31.25$, so <b>32 updates</b> (the last batch has 8 examples).</li></ol></div>
+<div class="chips"><span>stochastic gradient descent</span><span>batch gradient descent</span><span>mini-batch</span><span>epoch</span><span>noisy gradient</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q32">
+<div class="qh"><span class="badge">Q32</span><h2>What is regularization? Explain L1 and L2 and how they prevent overfitting.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>A student who memorises fails on new questions (overfitting). Regularization fines big weights to keep the model simple.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Regularization</b> reduces <b>overfitting</b> by adding a <b>penalty on complexity</b> to the loss.</li>
+<li><b>Formula</b>: $L = L_{data} + \lambda R(W)$, where $\lambda$ = strength (a hyperparameter).</li>
+<li><b>L1 (Lasso)</b>: $R = \sum|w|$. Gradient $\lambda\,\text{sign}(w)$ is a constant push to 0.</li>
+<li>L1 makes many weights <b>exactly zero</b> → <b>sparse</b> model, automatic <b>feature selection</b>.</li>
+<li><b>L2 (Ridge / weight decay)</b>: $R = \sum w^2$. Gradient $2\lambda w$ shrinks weights proportionally.</li>
+<li>L2 makes weights <b>small but not zero</b> → smooth model.</li>
+<li>Smaller, simpler weights mean less memorising and <b>better generalisation</b>.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Penalty and one update</div><ol><li>Weights $w = [2, -1]$, $\lambda = 0.1$.</li><li>L1 penalty: $0.1\times(|2|+|-1|) = 0.1\times3 = 0.3$.</li><li>L2 penalty: $0.1\times(2^2+(-1)^2) = 0.1\times5 = 0.5$.</li><li>Update of $w=2$ from the penalty only ($\eta=0.1$):</li><li>L1: $2 - 0.1\times0.1\times\text{sign}(2) = 2 - 0.01 = 1.99$.</li><li>L2: $2 - 0.1\times(2\times0.1\times2) = 2 - 0.04 = 1.96$.</li></ol></div>
+<div class="chips"><span>overfitting</span><span>penalty term</span><span>λ</span><span>L1 sparse</span><span>L2 weight decay</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q35">
+<div class="qh"><span class="badge">Q35</span><h2>Describe CNN architecture with a neat diagram: convolution, activation, pooling, FC layers.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Scan the page with a magnifying glass: early layers spot edges, later ones combine them, the last layer guesses.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li>A <b>CNN</b> has <b>convolution, activation (ReLU), pooling and fully connected (FC)</b> layers.</li>
+<li><b>Pattern</b>: INPUT → [CONV → ReLU → POOL] × M → FLATTEN → FC → softmax.</li>
+<li><b>Convolution</b>: a small <b>filter</b> (e.g. 3×3) slides over the image. At each spot: multiply, add, add a bias.</li>
+<li>Each filter gives one <b>feature map</b>. $N$ filters give depth $N$.</li>
+<li><b>Output size</b>: $W_{out} = \frac{W-K+2P}{S}+1$. <b>Params</b> $= (K\cdot K\cdot C+1)\times N$.</li>
+<li><b>ReLU</b>: $f(x)=\max(0,x)$ adds non-linearity and keeps the shape.</li>
+<li><b>Pooling</b> (2×2 max, stride 2): halves width and height, no weights, small shift tolerance.</li>
+<li><b>Flatten + FC</b>: combine all features. <b>Softmax</b> gives class probabilities.</li>
+</ol>
+<div class="flow"><span class="box">INPUT 32×32×3</span><span class="arr">→</span><span class="box">CONV+ReLU 32×32×16</span><span class="arr">→</span><span class="box">POOL 16×16×16</span><span class="arr">→</span><span class="box">FLATTEN 4096</span><span class="arr">→</span><span class="box">FC</span><span class="arr">→</span><span class="box">SOFTMAX</span></div>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Shapes through the diagram</div><ol><li>Input $32\times32\times3$.</li><li>Conv 16 filters $3\times3$, $P=1$, $S=1$: $\frac{32-3+2}{1}+1 = 32$ → $32\times32\times16$.</li><li>Params: $(3\cdot3\cdot3+1)\times16 = 448$.</li><li>Max-pool $2\times2$, stride 2: $32/2 = 16$ → $16\times16\times16$.</li><li>Flatten: $16\times16\times16 = 4096$ numbers → FC → softmax.</li></ol></div>
+<div class="chips"><span>convolution</span><span>feature map</span><span>ReLU</span><span>pooling</span><span>fully connected</span><span>softmax</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q36">
+<div class="qh"><span class="badge">Q36</span><h2>Input 32×32×3, 16 filters 3×3, stride 1, padding 1. Output size? Effect of stride and padding?</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Slide a 3×3 stamp. The zero border (padding) keeps the size at 32. 16 stamps give 16 sheets.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Given</b>: $W=H=32$, $C=3$, $K=3$, $N=16$, $S=1$, $P=1$.</li>
+<li><b>Formula</b>: $W_{out} = \frac{W-K+2P}{S}+1$.</li>
+<li><b>Depth</b> = number of filters = 16.</li>
+<li><b>Bigger stride</b> → smaller output (skips positions).</li>
+<li><b>More padding</b> → bigger output, keeps edge info. $P=\frac{K-1}{2}$ = <b>same padding</b>.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Full working</div><ol><li>Width: $\frac{32-3+2(1)}{1}+1 = 31+1 = \mathbf{32}$. Height is the same: 32.</li><li>Depth: 16 filters → 16.</li><li>**Output volume: $32\times32\times16$**.</li><li>Params: each filter is $3\times3\times3 = 27$ weights + 1 bias = 28. $28\times16 = \mathbf{448}$ (432 weights + 16 biases).</li><li><b>If stride = 2</b>: $\lfloor\frac{32-3+2}{2}\rfloor+1 = 15+1 = 16$ → $16\times16\times16$.</li><li><b>If padding = 0</b>: $\frac{32-3}{1}+1 = 30$ → $30\times30\times16$ (it shrinks).</li></ol></div>
+<div class="chips"><span>output size formula</span><span>stride</span><span>padding</span><span>same padding</span><span>depth = filters</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q40">
+<div class="qh"><span class="badge">Q40</span><h2>Limitations of basic RNNs. Explain vanishing and exploding gradients and their impact.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Whisper game: a small multiplier each step fades the message (vanishing); a big one blows it up (exploding).</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li>Basic RNN has <b>short memory</b>: it cannot learn <b>long-term dependencies</b>.</li>
+<li>Other limits: <b>slow</b> (step $t$ waits for $t-1$), high <b>BPTT memory</b>, one direction only, old info <b>overwritten</b>.</li>
+<li><b>Cause</b>: each step back multiplies the gradient by $W_{hh}^T$ and $\tanh'$ (≤ 1).</li>
+<li>Going back $n$ steps: $\frac{\partial e_n}{\partial h_0} = \prod_{t=1}^{n} W_{hh}^T\,\text{diag}(1-\tanh^2)\cdot\frac{\partial e_n}{\partial h_n}$.</li>
+<li><b>Vanishing</b>: largest singular value of $W_{hh}$ <b>&lt; 1</b> → product → 0. Early steps learn nothing.</li>
+<li><b>Exploding</b>: <b>&gt; 1</b> → product → huge. Weights jump, loss becomes NaN.</li>
+<li><b>Impact</b>: cannot link a word to one said 20 steps earlier.</li>
+<li><b>Fixes</b>: <b>LSTM/GRU</b> (vanishing), <b>gradient clipping</b> (exploding), truncated BPTT, good init.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Numbers</div><ol><li>Factor 0.5 per step, 20 steps: $0.5^{20} \approx 9.5\times10^{-7}$ → <b>vanishes</b>.</li><li>Factor 1.5 per step, 20 steps: $1.5^{20} \approx 3325$ → <b>explodes</b>.</li><li>Clipping: if $\|g\| = 50$ and threshold 5, then $g \leftarrow g\times\frac{5}{50}$, so the norm becomes 5.</li></ol></div>
+<div class="chips"><span>short memory</span><span>vanishing gradient</span><span>exploding gradient</span><span>singular value</span><span>gradient clipping</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q41">
+<div class="qh"><span class="badge">Q41</span><h2>Explain LSTM architecture: input, forget and output gates with equations.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>An RNN with a notebook (cell state) on a straight highway. Three doors (gates) decide what to erase, write and read.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>LSTM</b> (Hochreiter &amp; Schmidhuber, 1997) learns <b>long-term dependencies</b> with a <b>cell state</b> and <b>gates</b>.</li>
+<li>**Cell state $C_t$<b>: a 'conveyor belt' of memory, changed only by small </b>additive** updates.</li>
+<li><b>Gate</b> = <b>sigmoid</b> (0 to 1) × data. 0 = block all, 1 = let all through.</li>
+<li>All gates read $[h_{t-1}, x_t]$.</li>
+<li><b>Forget gate</b>: $f_t = \sigma(W_f[h_{t-1},x_t]+b_f)$. What to <b>erase</b>.</li>
+<li><b>Input gate</b>: $i_t = \sigma(W_i[h_{t-1},x_t]+b_i)$. How much new info to <b>write</b>.</li>
+<li><b>Candidate</b>: $\tilde C_t = \tanh(W_C[h_{t-1},x_t]+b_C)$.</li>
+<li><b>Cell update</b>: $C_t = f_t\odot C_{t-1} + i_t\odot\tilde C_t$.</li>
+<li><b>Output gate</b>: $o_t = \sigma(W_o[h_{t-1},x_t]+b_o)$; $\;h_t = o_t\odot\tanh(C_t)$.</li>
+<li>The additive path lets gradients flow → <b>no vanishing</b>.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: One LSTM step with numbers</div><ol><li>Given $C_{t-1}=2$, $f_t=0.5$, $i_t=0.8$, $\tilde C_t=1$, $o_t=0.6$.</li><li>Forget: $f_t\times C_{t-1} = 0.5\times2 = 1$.</li><li>Write: $i_t\times\tilde C_t = 0.8\times1 = 0.8$.</li><li>New cell: $C_t = 1 + 0.8 = \mathbf{1.8}$.</li><li>Hidden: $h_t = 0.6\times\tanh(1.8) = 0.6\times0.947 = \mathbf{0.568}$.</li></ol></div>
+<div class="chips"><span>cell state</span><span>forget gate</span><span>input gate</span><span>output gate</span><span>sigmoid</span><span>long-term memory</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q42">
+<div class="qh"><span class="badge">Q42</span><h2>Compare RNN, LSTM and advanced RNNs (architecture, memory, long-term dependencies, applications).</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>RNN is a goldfish. LSTM is a student with a notebook and 3 rules. GRU has a lighter notebook with 2 rules.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Vanilla RNN</b>: one tanh layer with a loop, $h_t = \tanh(W_{hh}h_{t-1}+W_{xh}x_t)$. No gates.</li>
+<li><b>LSTM</b>: extra <b>cell state</b> + <b>forget, input, output</b> gates. Additive memory path.</li>
+<li><b>GRU</b> (Cho, 2014): 2 gates, **update $z_t$<b> and </b>reset $r_t$**. No separate cell state.</li>
+<li>GRU update: $h_t = (1-z_t)\odot h_{t-1} + z_t\odot\tilde h_t$.</li>
+<li><b>Bidirectional</b>: one RNN reads left→right, another right→left. Each step sees past <b>and</b> future.</li>
+<li><b>Stacked (deep) RNN</b>: several recurrent layers.</li>
+<li><b>Encoder–decoder (seq2seq) + attention</b>: encoder reads input, decoder writes output (translation).</li>
+<li><b>Memory</b>: RNN short; LSTM long; GRU long (fewer params, faster).</li>
+</ol>
+<div class="tw"><table><tr><th>Model</th><th>Gates</th><th>Memory</th><th>Use</th></tr><tr><td>RNN</td><td>0</td><td>Short</td><td>Short sequences</td></tr><tr><td>LSTM</td><td>3</td><td>Long</td><td>Speech, translation</td></tr><tr><td>GRU</td><td>2</td><td>Long, lighter</td><td>Faster tasks, small data</td></tr><tr><td>Bi-RNN</td><td>—</td><td>Past + future</td><td>Tagging, NER</td></tr><tr><td>Seq2seq</td><td>—</td><td>Encoder → decoder</td><td>Translation, chatbots</td></tr></table></div>
+<div class="num"><div class="numh">🧮 Numerical, step by step: One GRU step</div><ol><li>$h_{t-1}=1$, $z_t=0.3$, $\tilde h_t=0.5$.</li><li>$h_t = (1-0.3)\times1 + 0.3\times0.5 = 0.7 + 0.15 = \mathbf{0.85}$.</li><li>So 70% of the old memory is kept and 30% is new.</li></ol></div>
+<div class="chips"><span>vanilla RNN</span><span>LSTM</span><span>GRU</span><span>bidirectional</span><span>seq2seq</span><span>attention</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q44">
+<div class="qh"><span class="badge">Q44</span><h2>Explain word embedding techniques. Supervised vs unsupervised embeddings with examples.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Give each word a home address on a map. Words with similar meanings live close together.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Word embedding</b> = <b>dense vector</b> (50–300 numbers) per word. <b>Similar words get similar vectors.</b></li>
+<li><b>Why</b>: <b>one-hot</b> vectors are huge and <b>orthogonal</b>, e.g. hotel · motel = 0.</li>
+<li><b>Distributional semantics</b>: 'You shall know a word by the company it keeps' (Firth, 1957).</li>
+<li><b>Count-based</b>: co-occurrence matrix + SVD. <b>GloVe</b> uses global co-occurrence counts.</li>
+<li><b>Word2Vec skip-gram</b>: predict context words from the centre word: $P(o|c)=\frac{\exp(u_o^Tv_c)}{\sum_w\exp(u_w^Tv_c)}$.</li>
+<li><b>Word2Vec CBOW</b>: predict the centre word from its context.</li>
+<li><b>Unsupervised</b> (self-supervised): learned from raw text, no labels. Examples: Word2Vec, GloVe, FastText.</li>
+<li><b>Supervised</b>: an embedding layer trained for a labelled task, e.g. sentiment or a classifier's Embedding layer.</li>
+<li>Famous result: <b>king − man + woman ≈ queen</b>.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Skip-gram pairs and softmax</div><ol><li>Sentence 'the cat sat', window 1, centre = cat.</li><li>Training pairs: (cat, the), (cat, sat).</li><li>Scores for 3 words: 2, 1, 0. $e^2=7.389$, $e^1=2.718$, $e^0=1$. Sum $= 11.107$.</li><li>Probabilities: $7.389/11.107 = 0.665$, $2.718/11.107 = 0.245$, $1/11.107 = 0.090$ (they add to 1).</li></ol></div>
+<div class="chips"><span>dense vector</span><span>distributional semantics</span><span>Word2Vec</span><span>GloVe</span><span>skip-gram / CBOW</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q45">
+<div class="qh"><span class="badge">Q45</span><h2>Embeddings for multi-relational data: entities and relations in vector space; applications.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Every thing is a point on a map, every relation an arrow. Paris + capital_of arrow lands on France.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Multi-relational data</b> = entities linked by many relation types, stored as **triples $(h, r, t)$<b> in a </b>knowledge graph**.</li>
+<li>Examples: (Paris, capital_of, France), (Einstein, born_in, Germany). Freebase, WordNet, Wikidata.</li>
+<li><b>Embedding</b>: each entity → vector $\mathbf e\in\mathbb R^d$; each relation → vector $\mathbf r$ (or matrix $M_r$).</li>
+<li>A <b>scoring function</b> $f(h,r,t)$ gives true facts high scores and false ones low.</li>
+<li><b>TransE</b>: relation = <b>translation</b>, $\mathbf h + \mathbf r \approx \mathbf t$; score $= -\|\mathbf h+\mathbf r-\mathbf t\|$.</li>
+<li>Train with <b>negative sampling</b>: corrupt $t$, push true triples above fake ones (margin loss).</li>
+<li><b>Applications</b>: <b>link prediction</b> (missing facts), question answering, recommendation, search, drug discovery.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: TransE score</div><ol><li>Paris $\mathbf h=(1,2)$, capital_of $\mathbf r=(2,0)$, France $\mathbf t=(3,2)$.</li><li>$\mathbf h+\mathbf r = (3,2)$. Distance to France $= \|(0,0)\| = 0$, so the score is 0 (best). <b>True.</b></li><li>Fake tail Germany $(5,1)$: $\mathbf h+\mathbf r-\mathbf t = (-2,1)$, $\|\cdot\|=\sqrt5 = 2.236$, score $-2.236$. <b>Less likely.</b></li></ol></div>
+<div class="chips"><span>knowledge graph</span><span>triple (h, r, t)</span><span>TransE</span><span>scoring function</span><span>link prediction</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q47">
+<div class="qh"><span class="badge">Q47</span><h2>Explain LeNet for handwritten digit recognition: conv, subsampling/pooling, FC layers.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>The grandparent of CNNs. It finds strokes, then loops, shrinks the picture, and a small classifier says 0–9.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>LeNet-5</b> (LeCun et al., 1998): 7-layer <b>CNN</b> for <b>digits</b> (MNIST, bank cheques), about <b>60k params</b>.</li>
+<li>Used <b>tanh/sigmoid</b> and <b>average pooling</b> (subsampling).</li>
+<li><b>Conv layers</b>: learn local features (edges → strokes → shapes) with shared $5\times5$ filters.</li>
+<li><b>Pooling/subsampling</b>: halves the size, reduces computation, tolerates small shifts.</li>
+<li><b>FC layers</b>: combine features and classify into 10 digits.</li>
+<li><b>Flow</b>: Input → C1 → S2 → C3 → S4 → C5 → F6 → Output(10).</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Every layer: size and parameters</div><ol><li><b>Input</b> $32\times32\times1$.</li><li><b>C1</b>: 6 filters $5\times5$: $32-5+1 = 28$ → $28\times28\times6$. Params $(5\cdot5\cdot1+1)\times6 = 156$.</li><li><b>S2</b>: $2\times2$ pool, stride 2 → $14\times14\times6$.</li><li><b>C3</b>: 16 filters $5\times5$: $14-5+1 = 10$ → $10\times10\times16$. Params $(5\cdot5\cdot6+1)\times16 = 2416$.</li><li><b>S4</b>: pool → $5\times5\times16 = 400$ values.</li><li><b>C5</b>: 120 units: $(400+1)\times120 = 48{,}120$.</li><li><b>F6</b>: 84 units: $(120+1)\times84 = 10{,}164$.</li><li><b>Output</b>: 10 units: $(84+1)\times10 = 850$.</li><li><b>Total</b> $\approx 156+2416+48120+10164+850 = 61{,}706 \approx 60\text{k}$.</li></ol></div>
+<div class="chips"><span>LeNet-5</span><span>convolution</span><span>subsampling / average pooling</span><span>fully connected</span><span>MNIST</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q48">
+<div class="qh"><span class="badge">Q48</span><h2>Explain MiniVGGNet. How does it differ from LeNet? Why do deeper CNNs help?</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>A small cousin of VGGNet with simple rules: tiny 3×3 filters, two convs before each pool, double the filters each time.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>MiniVGGNet</b> = small <b>VGGNet</b> (Simonyan &amp; Zisserman, 2014) for $32\times32\times3$ images like <b>CIFAR-10</b>.</li>
+<li><b>Rule 1</b>: only <b>3×3</b> filters, same padding.</li>
+<li><b>Rule 2</b>: <b>two CONV → ReLU</b> before each <b>POOL</b>.</li>
+<li><b>Rule 3</b>: <b>double the filters</b> after each pool: 32 → 64.</li>
+<li>Uses <b>Batch Normalization</b> and <b>Dropout</b> for stable training and less overfitting.</li>
+<li><b>vs LeNet</b>: deeper; 3×3 not 5×5; ReLU not tanh; max not average pool; BN + dropout; colour images; about 2.2M params vs 60k.</li>
+<li><b>Why deeper helps</b>: two 3×3 convs see a 5×5 area with fewer weights and more non-linearity → richer features → higher accuracy.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Shapes and parameters</div><ol><li>Input $32\times32\times3$.</li><li>CONV 32 → $32\times32\times32$: $(3\cdot3\cdot3+1)\times32 = 896$.</li><li>CONV 32 → $32\times32\times32$: $(3\cdot3\cdot32+1)\times32 = 9{,}248$.</li><li>POOL → $16\times16\times32$.</li><li>CONV 64 → $16\times16\times64$: $(3\cdot3\cdot32+1)\times64 = 18{,}496$.</li><li>CONV 64 → $16\times16\times64$: $(3\cdot3\cdot64+1)\times64 = 36{,}928$.</li><li>POOL → $8\times8\times64$. Flatten: $8\cdot8\cdot64 = 4096$.</li><li>FC 512: $(4096+1)\times512 = 2{,}097{,}664$.  FC 10: $(512+1)\times10 = 5{,}130$.</li><li>Total ≈ <b>2.17 million</b> (plus small BN params).</li><li>Receptive field: two 3×3 = 5×5 area. Weights: $2\times9 = 18$ vs $25$ for one 5×5.</li></ol></div>
+<div class="chips"><span>3×3 filters</span><span>stacked conv</span><span>double filters</span><span>batch norm</span><span>dropout</span><span>depth</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q49">
+<div class="qh"><span class="badge">Q49</span><h2>Step-by-step neural network in Python for classification (preprocess, architecture, activations, loss, optimiser, training, evaluation).</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Baking: get ingredients (data), clean them (preprocess), pick a recipe (architecture), bake (train), taste (evaluate).</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Task</b>: classify <b>MNIST</b> digits (10 classes) with a dense network in <b>Keras</b>.</li>
+<li><b>Load</b>: 60,000 train + 10,000 test images, each $28\times28$.</li>
+<li><b>Preprocess</b>: flatten to 784; <b>normalise</b> ÷ 255 to [0, 1].</li>
+<li><b>One-hot</b> labels (3 → [0,0,0,1,0,0,0,0,0,0]); keep a 10% <b>validation set</b>.</li>
+<li><b>Architecture</b>: 784 → Dense 128 (ReLU) → Dropout 0.2 → Dense 64 (ReLU) → Dense 10 (softmax).</li>
+<li><b>Activations</b>: <b>ReLU</b> in hidden layers (fast, no vanishing); <b>softmax</b> at output.</li>
+<li><b>Loss</b>: <b>categorical cross-entropy</b>. <b>Optimiser</b>: <b>Adam</b> (lr 0.001).</li>
+<li><b>Train</b>: <code>model.fit(x, y, epochs=10, batch_size=32, validation_split=0.1)</code>.</li>
+<li><b>Evaluate</b>: test accuracy (about 98%), confusion matrix, precision/recall.</li>
+<li><b>Predict</b>: <code>argmax</code> of the softmax output.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Count the parameters</div><ol><li>784 → 128: $(784+1)\times128 = 100{,}480$.</li><li>128 → 64: $(128+1)\times64 = 8{,}256$.</li><li>64 → 10: $(64+1)\times10 = 650$.</li><li>Dropout has 0 params. <b>Total = 109,386</b>.</li><li>Batches per epoch: $54{,}000/32 = 1687.5$ → 1688 updates.</li></ol></div>
+<div class="chips"><span>preprocessing</span><span>normalisation</span><span>ReLU / softmax</span><span>cross-entropy</span><span>Adam</span><span>evaluation</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q50">
+<div class="qh"><span class="badge">Q50</span><h2>Image classification with a pretrained model on MNIST/CIFAR-10: workflow, transfer learning, prediction, metrics.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Hire a chef who already cooks (ImageNet model) and only teach them your menu (10 CIFAR classes).</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Transfer learning</b>: reuse a model trained on <b>ImageNet</b> (1.2M images) as the start.</li>
+<li>Benefits: <b>less data, less time, higher accuracy</b>.</li>
+<li><b>Dataset</b>: <b>CIFAR-10</b>, 60,000 colour images $32\times32\times3$, 10 classes; 50k train / 10k test.</li>
+<li><b>Preparation</b>: split train/val/test; <b>resize</b> to 96×96 (or 224); normalise with the model's <code>preprocess_input</code>.</li>
+<li><b>Augmentation</b>: random flips, rotations, shifts → less overfitting.</li>
+<li><b>Model selection</b>: ResNet50 / VGG16 / MobileNet, <code>include_top=False</code>.</li>
+<li><b>Step A, feature extraction</b>: <b>freeze</b> the base; add GlobalAvgPool → Dense → Dense 10 softmax; train the head.</li>
+<li><b>Step B, fine-tuning</b>: unfreeze the top layers; train with a <b>small learning rate</b> (1e-5).</li>
+<li><b>Prediction</b>: preprocess the new image → <code>model.predict</code> → <code>argmax</code> → class name.</li>
+<li><b>Metrics</b>: accuracy, precision, recall, F1, confusion matrix.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Metrics with numbers</div><ol><li>Accuracy: 9,200 correct of 10,000 → $9200/10000 = 92\%$.</li><li>For class 'cat': TP = 90, FP = 10, FN = 20.</li><li>Precision $= \frac{TP}{TP+FP} = \frac{90}{100} = 0.90$.</li><li>Recall $= \frac{TP}{TP+FN} = \frac{90}{110} = 0.818$.</li><li>F1 $= \frac{2PR}{P+R} = \frac{2(0.9)(0.818)}{1.718} = 0.857$.</li></ol></div>
+<div class="chips"><span>transfer learning</span><span>ImageNet</span><span>freeze / fine-tune</span><span>data augmentation</span><span>precision / recall / F1</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q52">
+<div class="qh"><span class="badge">Q52</span><h2>What is parameter sharing in RNNs? Why are the same weights used at every time step?</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>One recipe for every pancake: 5 or 500 pancakes, the recipe is the same.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>Parameter sharing</b>: the <b>same weights</b> $W_{xh}, W_{hh}, W_{hy}$ are used at <b>every time step</b>.</li>
+<li>$h_t = \tanh(W_{hh}h_{t-1} + W_{xh}x_t)$ for all $t$.</li>
+<li><b>Variable length</b>: one cell runs 5 or 500 times; no new layer per position.</li>
+<li><b>Same job each step</b>: 'mix old memory with new input' does not depend on position.</li>
+<li><b>Fewer parameters</b>: count does <b>not grow</b> with length → less memory, less overfitting.</li>
+<li><b>Generalises across positions</b>: 'not good' learnt at position 3 works at position 30.</li>
+<li>In <b>BPTT</b>, gradients from all steps are <b>summed</b> into the one shared weight set (like a CNN filter).</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Count with and without sharing</div><ol><li>Input size 100, hidden size 50.</li><li>$W_{xh}$: $100\times50 = 5000$. $W_{hh}$: $50\times50 = 2500$. Bias: 50.</li><li>Shared RNN: $5000+2500+50 = \mathbf{7550}$ for <b>any</b> length.</li><li>No sharing, 10 steps: $7550\times10 = 75{,}500$. For 100 steps: 755,000.</li></ol></div>
+<div class="chips"><span>shared weights</span><span>variable length</span><span>fewer parameters</span><span>generalisation</span><span>gradients summed</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q55">
+<div class="qh"><span class="badge">Q55</span><h2>Differentiate between cell state and hidden state in an LSTM.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Cell state is the LSTM's private diary. Hidden state is what it says out loud now, a filtered part of the diary.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li>**Cell state $C_t$<b>: </b>long-term memory**, the conveyor belt. $C_t = f_t\odot C_{t-1} + i_t\odot\tilde C_t$.</li>
+<li>**Hidden state $h_t$<b>: </b>short-term / working memory<b> and the </b>output**. $h_t = o_t\odot\tanh(C_t)$.</li>
+<li>$C_t$ is controlled by the <b>forget and input gates</b>; $h_t$ by the <b>output gate</b>.</li>
+<li>$C_t$ stays inside the cell; $h_t$ goes to the output, the next layer and the gates.</li>
+<li><b>In one line</b>: $C_t$ <b>stores</b>; $h_t$ is the <b>filtered part shown</b> now.</li>
+</ol>
+<div class="tw"><table><tr><th>Point</th><th>Cell state C_t</th><th>Hidden state h_t</th></tr><tr><td>Role</td><td>Long-term memory</td><td>Short-term memory, output</td></tr><tr><td>Equation</td><td>f⊙C(t−1) + i⊙C̃</td><td>o⊙tanh(C(t))</td></tr><tr><td>Gates</td><td>Forget + input</td><td>Output</td></tr><tr><td>Range</td><td>Unbounded</td><td>−1 to 1</td></tr><tr><td>Visible outside?</td><td>No</td><td>Yes</td></tr></table></div>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Same step, both states</div><ol><li>$C_{t-1}=2$, $f=0.5$, $i=0.8$, $\tilde C=1$, $o=0.6$.</li><li>$C_t = 0.5(2) + 0.8(1) = 1.8$ → long memory (can exceed 1).</li><li>$h_t = 0.6\times\tanh(1.8) = 0.6\times0.947 = 0.568$ → output (always between −1 and 1).</li></ol></div>
+<div class="chips"><span>cell state</span><span>hidden state</span><span>long-term vs short-term</span><span>output gate</span><span>tanh</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q56">
+<div class="qh"><span class="badge">Q56</span><h2>What is one-hot encoding of words? Its limitations for semantic similarity.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Each word gets its own light switch; only its switch is ON. So hotel and motel look as different as hotel and cat.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>One-hot</b>: each word = vector of length $|V|$ (vocabulary size) with <b>1 at its index, 0 elsewhere</b>.</li>
+<li>Example $V$ = {cat, hotel, motel, dog}: hotel = [0,1,0,0], motel = [0,0,1,0].</li>
+<li><b>No similarity</b>: vectors are <b>orthogonal</b>, so the dot product is always 0.</li>
+<li><b>Huge and sparse</b>: length = vocabulary (e.g. 500,000), almost all zeros. Big weight matrices (<b>curse of dimensionality</b>).</li>
+<li><b>No meaning</b>: no synonyms, no analogies (king − man + woman ≈ queen); <b>unknown words</b> have no vector.</li>
+<li><b>Solution</b>: dense <b>word embeddings</b> (Word2Vec, GloVe).</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Dot products</div><ol><li>hotel · motel $= 0\cdot0 + 1\cdot0 + 0\cdot1 + 0\cdot0 = \mathbf 0$.</li><li>hotel · cat $= 0\cdot1 + 1\cdot0 + 0 + 0 = \mathbf 0$.</li><li>So similar (hotel, motel) and different (hotel, cat) score the same: <b>no similarity information</b>.</li><li>Size: $|V| = 500{,}000$ → each word uses 500,000 numbers with 499,999 zeros.</li></ol></div>
+<div class="chips"><span>one-hot vector</span><span>orthogonal (dot product 0)</span><span>sparse</span><span>vocabulary-sized</span><span>no semantic similarity</span></div>
+<a class="top" href="#nav">↑ back to list</a></section><section class="card" id="q58">
+<div class="qh"><span class="badge">Q58</span><h2>Explain BPTT: forward and backward passes of an RNN; need for truncated BPTT.</h2></div>
+<div class="idea"><span class="lbl">Simple idea</span>Lay the time steps out like dominoes, run forward to see the mistakes, walk back to share the blame. For long rows, walk back only a short stretch.</div>
+<div class="lbl2">Write this</div><ol class="steps">
+<li><b>BPTT</b> trains an RNN by <b>unrolling</b> it over time and doing normal backprop on the unrolled net.</li>
+<li>The unrolled RNN is <b>one big feed-forward network</b>; gradients of the shared weights are <b>summed</b> over all steps.</li>
+<li><b>Forward pass</b> ($h_0=0$): $h_t = \tanh(W_{hh}h_{t-1}+W_{xh}x_t+b)$, $\hat y_t = \text{softmax}(W_{hy}h_t)$.</li>
+<li>Total loss $L = \sum_{t=1}^{T} L_t$. **Store every $h_t$** for the backward pass.</li>
+<li><b>Backward pass</b> ($t = T \dots 1$): error at $h_t$ comes from its <b>own output</b> and from <b>future steps</b>.</li>
+<li>$\frac{\partial e}{\partial h_{t-1}} = W_{hh}^T\big[(1-\tanh^2)\odot\frac{\partial e}{\partial h_t}\big]$.</li>
+<li>Gradients: $\frac{\partial L}{\partial W} = \sum_t \frac{\partial L_t}{\partial W}$, then update $W \leftarrow W - \eta\frac{\partial L}{\partial W}$.</li>
+<li><b>Problems with full BPTT on long sequences</b>: memory grows with $T$, slow, vanishing/exploding gradients.</li>
+<li><b>Truncated BPTT</b>: run forward over the whole sequence but backprop only <b>k steps</b> (e.g. 20–50) at a time; carry $h$ forward.</li>
+<li><b>Benefit</b>: less memory, faster updates, more stable. <b>Cost</b>: dependencies longer than $k$ are not learned directly.</li>
+</ol>
+<div class="num"><div class="numh">🧮 Numerical, step by step: Why truncate</div><ol><li>Sequence length $T = 1000$, truncation $k = 50$.</li><li>Chunks: $1000/50 = 20$, so 20 updates instead of 1.</li><li>Memory: store 50 hidden states instead of 1000 (20× less).</li><li>Gradient factor 0.9 per step: $0.9^{50} = 0.005$ and $0.9^{1000} \approx 1.7\times10^{-46}$. Going back 1000 steps is useless anyway.</li></ol></div>
+<div class="chips"><span>unrolling</span><span>forward pass</span><span>backward pass</span><span>shared weights summed</span><span>truncated BPTT</span></div>
+<a class="top" href="#nav">↑ back to list</a></section>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',function(){renderMathInElement(document.body,{delimiters:[{left:'$',right:'$',display:false}],throwOnError:false})});
+</script>
+</body></html>
